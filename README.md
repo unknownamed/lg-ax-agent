@@ -4,7 +4,7 @@
 
 결과물은 기획 제안을 먼저 보여 주는 웹 화면과 원문을 대조할 수 있는 근거 부록입니다. 개발용 저장소에서 생성한 합성 자료 화면으로 결과물의 형태를 미리 볼 수 있습니다.
 
-[결과 뷰어 시연 영상 · 합성 시험 자료](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-harness@37367cbcb7f7653b5f791a2d7ba3df6fc4e5327f/docs/demo/walkthrough.mp4)
+![합성 시험 자료로 만든 상품 기획안과 근거가 결과 뷰어에 표시되는 과정](https://raw.githubusercontent.com/unknownamed/lg-ax-harness/37367cbcb7f7653b5f791a2d7ba3df6fc4e5327f/docs/demo/walkthrough.gif)
 
 ## 팀 배포본 사용하기
 
