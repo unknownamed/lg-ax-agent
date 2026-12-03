@@ -6,6 +6,12 @@
 
 ![합성 시험 자료로 만든 상품 기획안과 근거가 결과 뷰어에 표시되는 과정](https://raw.githubusercontent.com/unknownamed/lg-ax-harness/37367cbcb7f7653b5f791a2d7ba3df6fc4e5327f/docs/demo/walkthrough.gif)
 
+## 상품기획 프로젝트에서 이 배포본의 역할
+
+팀의 [웹 작업실](https://github.com/unknownamed/lg-ax-2026)은 후기와 제품 자료를 읽고 기획 질문을 구성하는 과정을 보여 줍니다. 이 저장소에서는 같은 프로젝트의 시험판을 내려받아 실행기에 맞는 환경에서 열 수 있습니다. [결과 뷰어](https://github.com/unknownamed/lg-ax-harness)에서는 완성된 개선안과 근거 부록을 읽을 수 있습니다.
+
+검수에서는 배포 ZIP의 내용과 체크섬을 확인하고, 합성 기획 결과를 내보내 브라우저에서 열었습니다. 외부 모델을 호출해 새 상품기획안을 만드는 단계는 별도입니다.
+
 ## 팀 배포본 사용하기
 
 1. [팀의 v0.20.0 시험판](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-agent/releases/tag/product-v0.20.0)에서 `lg-ax-judge-product-v0.20.0.zip`을 받습니다.
