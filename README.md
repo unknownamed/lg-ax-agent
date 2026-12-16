@@ -1,6 +1,6 @@
 # LG AX · 상품기획 에이전트 배포본
 
-LG AX 해커톤에서 만든 주방 가전 상품기획 에이전트를 심사위원에게 나눠 준 배포 저장소입니다. 개발 저장소를 받지 않고도 Codex나 Claude Code에서 에이전트를 열 수 있도록, 실행기별 작업 폴더를 묶은 ZIP 시험판과 설치 스크립트를 담았습니다.
+LG전자와 함께하는 국립창원대 AX 해커톤에서 만든 주방 가전 상품기획 에이전트를 심사위원에게 나눠 준 배포 저장소입니다. 개발 저장소를 받지 않고도 Codex나 Claude Code에서 에이전트를 열 수 있도록, 실행기별 작업 폴더를 묶은 ZIP 시험판과 설치 스크립트를 담았습니다.
 
 <img src="https://raw.githubusercontent.com/unknownamed/lg-ax-harness/37367cbcb7f7653b5f791a2d7ba3df6fc4e5327f/docs/demo/walkthrough.gif" width="700" alt="합성 시험 자료로 만든 기획 제안과 근거, 보고서가 결과 화면에 표시되는 모습">
 
